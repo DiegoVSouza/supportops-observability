@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\estudo\Golpe\lab\projects\p03\artifacts\evidence\service-integration-027\run-services.py", line 53, in <module>
+    raise RuntimeError("cached_image_missing")
+RuntimeError: cached_image_missing

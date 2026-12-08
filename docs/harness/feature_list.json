@@ -75,9 +75,9 @@
     },
     {
       "id": "content-safe-telemetry-failures",
-      "status": "PASS_LOCAL_SPAN_PRIVACY; SERVICE_INTEGRATION_INCOMPLETE",
-      "evidence": "artifacts/evidence/content-safe-exporter-failures/; artifacts/evidence/span-status-privacy-017/",
-      "detail": "Sync/async spans omit exception events and status descriptions and record fixed error categories; setup/flush/shutdown failures are observable through bounded counters and boolean status. Production exporter delivery and service integration remain INCOMPLETE."
+      "status": "PASS_LOCAL_SPAN_PRIVACY; PASS_LOCAL_SERVICE_INTEGRATION; PRODUCTION_ACCEPTANCE_PENDING",
+      "evidence": "artifacts/evidence/content-safe-exporter-failures/; artifacts/evidence/span-status-privacy-017/; artifacts/evidence/service-integration-027/ (locked fake full gate with services, exit 0 on 2026-12-08)",
+      "detail": "Sync/async spans omit exception events and status descriptions and record fixed error categories; setup/flush/shutdown failures are observable through bounded counters and boolean status. Local service integration passed on 2026-12-08 (three synthetic traces in Jaeger, dashboard, four firing alerts). Production exporter delivery reliability remains PENDING."
     },
     {
       "id": "exception-status-description-content-free",
